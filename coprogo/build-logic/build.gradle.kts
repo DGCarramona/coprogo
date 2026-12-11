@@ -11,7 +11,7 @@ dependencies {
     implementation("org.flywaydb:flyway-core:13.12.1")
     implementation("org.flywaydb:flyway-database-postgresql:13.12.1")
     implementation("org.jooq:jooq-codegen:3.21.9")
-    implementation("org.postgresql:postgresql:42.7.14")
+    implementation("org.postgresql:postgresql:42.7.15")
 }
 
 gradlePlugin {
