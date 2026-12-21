@@ -5,7 +5,7 @@ plugins {
 
 dependencies {
     implementation(kotlin("stdlib"))
-    implementation("com.fasterxml.jackson.core:jackson-databind:2.23.0")
+    implementation("com.fasterxml.jackson.core:jackson-databind:2.23.1")
 
     compileOnly("org.pitest:pitest-entry:1.30.2")
     compileOnly("org.pitest:pitest:1.30.2")
