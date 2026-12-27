@@ -30,7 +30,7 @@ jobs:
           java-version: '25'
 
       - name: Generate and submit Gradle dependency graph
-        uses: gradle/actions/dependency-submission@v6.4.1
+        uses: gradle/actions/dependency-submission@v6.5.0
         with:
           build-root-directory: coprogo
           gradle-version: '9.5.0'
